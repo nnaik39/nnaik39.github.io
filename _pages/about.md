@@ -27,8 +27,6 @@ Hi there! I'm a writer living in San Francisco. Please contact me at nandita.nai
 
 ## Poetry
 
-- ["Hibernation,"](https://therisingphoenixreview.com/2017/08/16/hibernation-by-nandita-naik/) Rising Phoenix Review (nominated for Best of the Net)
-- ["Cagelife,"](https://therisingphoenixreview.com/2017/08/22/cagelife-nandita-naik/) Rising Phoenix Review
 - ["Burn,"](https://bluemarblereview.com/burn/) Blue Marble Review
 - ["Drowning,"](https://readymag.com/u21126619/925660/19/) Crashtest
 - "Ageless," Polyphony HS (print)
@@ -43,3 +41,6 @@ Hi there! I'm a writer living in San Francisco. Please contact me at nandita.nai
 - [Foyle Young Poets, Commended](https://poetrysociety.org.uk/competitions/foyle-young-poets-of-the-year-award/)
 - [Keats-Shelley Young Romantics Poetry Prize Finalist](https://keats-shelley.org/news/2018s_keats_shelley_prize_awards)
 - [Poetry Matters Prize Finalist](https://soundcloud.com/poetrymattersproject/ghost-nandita-naik)
+
+## Academic
+- ["You Know, I'll Be Free": Gnosticism, Feminism, and Creativity in David Bowie's *Blackstar*](https://nanditanaik.com/assets/pdf/naik_iaspm_paper.pdf) (presented at IASPM 2022)
